@@ -1,3 +1,3 @@
 Welcome to the Comic-collection wiki!
 
-[Feature List]{.feature-list}
+[Feature List](./feature-list)
