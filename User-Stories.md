@@ -1,12 +1,15 @@
 # User Stories
 ## Login
+
+As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
+
 ### Questions
 - Will the user enter a username or an email address to login?
     - User will login via email and password
 - What routes should we use for login?
     - User will login via /login route
 - Where should the user be redirected after login?
-    - User will be redirected to the / homepage
+    - User will be redirected to the /homepage
 - Will we allow OAuth authentication via a third party?
     - Not yet -- maybe in a future story
 - What happens if the user doesn't exist yet?
@@ -34,8 +37,11 @@
 6. Given that I am a logged-out user
     - When I try to navigate to the homepage at the / route
     - Then I will be redirected to the /login route
+
 ## Signup
-     - As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Bluebird.
+
+As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Comic Collection.
+
 ### Questions
     - Will the user enter a username and an email address to signup?
     - Will we confirm their password during signup?
@@ -68,7 +74,7 @@ As a first-time user who just wants to demo Bluebird, I want to be able to try o
         - Then I will be redirected to a fake user website with login "demo"
         - I will be logged in as demo user
     - Given that I am a demo user
-        - Then I will be able to access pre-populated comicshelves and read statuses.
+        - Then I will be able to access pre-populated comic shelves and read statuses.
         - Then I will be able to post reviews and comments under the name "demo"
         - Then I will basically have all features of a logged in user under "demo"
 ## Logout
@@ -85,4 +91,27 @@ As a first-time user who just wants to demo Bluebird, I want to be able to try o
     - What happens when I click on a comic?
     - How do we populate without an API?
     - Can we view comics on our homepage
-### A
+    - Search?
+### Acceptance Criteria
+    - 
+
+## Comic Shelves
+### Questions
+
+### Acceptance Criteria
+
+
+## Reviews
+### Questions
+
+### Acceptance Criteria
+
+
+## Read Status
+### Questions
+
+### Acceptance Criteria
+
+## BONUS - Search Across Multiple Models
+
+## BONUS - Tags
