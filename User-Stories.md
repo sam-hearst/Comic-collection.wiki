@@ -35,7 +35,7 @@
     - When I try to navigate to the homepage at the / route
     - Then I will be redirected to the /login route
 ## Signup
-- As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Bluebird.
+    - As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Bluebird.
 ### Questions
     - Will the user enter a username and an email address to signup?
     - Will we confirm their password during signup?
