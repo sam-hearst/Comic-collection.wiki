@@ -23,7 +23,7 @@
     - When I'm on the /login route
     - Then there will be a login form with an email and password field and a "Login" button to submit the form.
 2. When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button
-- Then at the top of the form, I will see a red message Invalid Login :( please try again.
+    - Then at the top of the form, I will see a red message Invalid Login :( please try again.
 3. When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
     - Then at the top of the form, I will see a red message Invalid Login :( please try again.
 4. When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
@@ -58,3 +58,31 @@
     - When I refresh the homepage at the / route
     - Then I will still be logged in
 ## Demo User
+As a first-time user who just wants to demo Bluebird, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Bluebird without having to go through the trouble of creating a new account.
+
+### Questions
+    - Do demo users have full access to all readings and reviews? 
+    - Should the demo users be able to post? 
+### Acceptance Criteria
+    - When I choose the demo user option
+        - Then I will be redirected to a fake user website with login "demo"
+        - I will be logged in as demo user
+    - Given that I am a demo user
+        - Then I will be able to access pre-populated comicshelves and read statuses.
+        - Then I will be able to post reviews and comments under the name "demo"
+        - Then I will basically have all features of a logged in user under "demo"
+## Logout
+### Questions
+    - Can someone access my information after I am logged out?
+### Acceptance Criteria
+    - When I click the logout button
+        - Account information is hidden from the browser
+        - Remove the session login status
+        - Redirect to login/home page
+
+## Comics
+### Questions
+    - What happens when I click on a comic?
+    - How do we populate without an API?
+    - Can we view comics on our homepage
+### A
