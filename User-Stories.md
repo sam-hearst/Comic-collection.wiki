@@ -111,9 +111,24 @@ As a user, when I access the home page there is a populated list of comics.
 
 
 ## Reviews
+As a logged in user, I will be able to post a review on any book and have it persist on the database.
 ### Questions
+- Will the reviews be loaded asynchronously with AJAX or will it require a reload of the page?
+- Will a user be able to delete/edit a comment? 
+- Will there be any constraints on our review (max characters amout?)
+- Will there be a textarea input available on the book page or will I need to be redirected to a different page to fill out a review?
 
-### Acceptance Criteria
+### Acceptance Criteria (needs to be reviewed by team)!!!!
+- When I am directed to the page of a specific book
+    - I will see a textarea input to input a review, with a button to submit my review
+- When I submit my review
+    - My review will persist under that book 
+- When I edit a review
+    -  I will be placed into an editing textarea to change my review
+    -  My changes will persist on the review
+- When I delete a review
+    - The review will be removed from the book on the DOM
+    - The review will be destroyed in our database / status of deleted will be added(potential recovery)
 
 
 ## Read Status
