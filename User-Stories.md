@@ -63,21 +63,26 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 5. Given that I am a user that just signed up
     - When I refresh the homepage at the / route
     - Then I will still be logged in
+
 ## Demo User
-As a first-time user who just wants to demo Bluebird, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Bluebird without having to go through the trouble of creating a new account.
+As a first-time user who just wants to demo Comic Collection, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Comic Collection without having to go through the trouble of creating a new account.
 
 ### Questions
     - Do demo users have full access to all readings and reviews? 
     - Should the demo users be able to post? 
 ### Acceptance Criteria
     - When I choose the demo user option
-        - Then I will be redirected to a fake user website with login "demo"
+        - Then I will be redirected to the Home page with login "demo"
         - I will be logged in as demo user
     - Given that I am a demo user
         - Then I will be able to access pre-populated comic shelves and read statuses.
-        - Then I will be able to post reviews and comments under the name "demo"
-        - Then I will basically have all features of a logged in user under "demo"
+        - Then I will be able to post persisting reviews and comments under the name "demo".
+        - Then I will have all features of a logged in user under "demo".
+
 ## Logout
+
+As a logged-in user I want to log out via button on the navigation bar so that I can hide my account information to the rest of the users on this device.
+
 ### Questions
     - Can someone access my information after I am logged out?
 ### Acceptance Criteria
@@ -87,8 +92,12 @@ As a first-time user who just wants to demo Bluebird, I want to be able to try o
         - Redirect to login/home page
 
 ## Comics
+
+As a user, when I access the home page there is a populated list of comics. 
+
 ### Questions
     - What happens when I click on a comic?
+        - I am redirected to the comic's info page comics/:id
     - How do we populate without an API?
     - Can we view comics on our homepage
     - Search?
