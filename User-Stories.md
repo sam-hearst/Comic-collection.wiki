@@ -132,7 +132,25 @@ As a logged in user, I will be able to post a review on any book and have it per
 
 
 ## Read Status
+As a logged in user, I want to be able to update my read status of a book so that I can keep track of the books I want to read and have read. 
 ### Questions
+- How will this function be performed?
+    - Through AJAX 
+- What will the different statuses be? 
+    - Read, Want to read, Currently reading, and null/no click 
+- How will the read status be related to the comic-shelves? 
+    - These statuses will be made into shelves and books can be added to multiple shelves
+
+### Acceptance Criteria
+- Given that I'm a logged-out user and
+    - When I'm on the / route
+    - Then there will be a option to change the status of a book
+- When I change the status of a book, 
+    - Then that change will be stored in the database 
+- When I add a book to another shelf outside of the read statuses 
+    - Then my book will be kept on both shelves 
+
+
 
 ### Acceptance Criteria
 
