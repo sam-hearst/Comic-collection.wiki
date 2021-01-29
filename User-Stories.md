@@ -93,16 +93,28 @@ As a logged-in user I want to log out via button on the navigation bar so that I
 
 ## Comics
 
-As a user, when I access the home page there is a populated list of comics. 
+As a user, when I access the home page there is a populated list of comics. I want to be able to search through the comic books by title. I want to be able to click on a comic book and be taken to a page containing details and reviews for the comic.
 
 ### Questions
     - What happens when I click on a comic?
         - I am redirected to the comic's info page comics/:id
     - How do we populate without an API?
-    - Can we view comics on our homepage
-    - Search?
+        - We will find comic information through another source (ie Google Books) and seed the database by hand.
+    - What will the details page contain?
+        - Comic detail will be: title, description, author, pages, publisher, and published date.
+        - Comic reviews will be below the comic details.
+    - How will the search function work.
+        - Users will be able to enter a string into the header's search bar and have a page containing matching titles returned.
 ### Acceptance Criteria
-    - 
+    - Given that I am a logged in user and I click on a comic from the home page
+        - I will be taken to the comic's details page that will also contain a button to add the comic to a comic shelf.
+        - Comic detail will be: title, description, author, pages, publisher, and published date.
+        - Comic reviews will be below the comic details.
+        - Layout will be similar to Good Reads.
+        - Sidebars?
+    - Given that I am a public or logged in user
+        - When I enter a search string, matching titles will be returned to be in a new page.
+        - The layout of the new page will match the layout of the home page.
 
 ## Comic Shelves
 ### Questions
