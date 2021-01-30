@@ -131,6 +131,19 @@ As a logged in user, I want to access my comic book shelves so that I can keep t
    
 
 ### Acceptance Criteria
+- Given that I am a logged in user
+    - When I navigate to the /bookshelves route
+    - Then I will be shown a list of all my books
+- Given that I am on the bookshelves page
+    - When I click on a bookshelf 
+    - Then I will be shown all the books on that bookshelf
+- Given that I am on the bookshelves page 
+    - When I delete a book from a shelf
+    - Then that book is deleted from that shelf
+- Give that I am on the homepage  
+    - When I add a book to a shelf
+    - Then that book will be added to that shelf
+
 
 
 ## Reviews
