@@ -17,3 +17,25 @@ Navigation bar, list of comic books, comics search, comics reviews, add comics b
 Authentication required to access
 
 Navigation bar, details for specified comic, comic review form, comic add/delete button to a comic shelve, comic like/unlike button
+
+## **/my/comicshelves**
+
+A list of all the comics previously added to the user  comic shelves
+
+A list of all the comic shelf links. 
+
+
+## **/my/comishelves/{name}**
+
+Query all comics with relation to the default shelf.
+
+## **/my/comishelves/custom/{name}**
+
+Query all comics with relation to that custom shelf.
+
+
+
+
+
+
+
