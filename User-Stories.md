@@ -117,7 +117,18 @@ As a user, when I access the home page there is a populated list of comics. I wa
         - The layout of the new page will match the layout of the home page.
 
 ## Comic Shelves
+As a logged in user, I want to access my comic book shelves so that I can keep track of all my books
+
 ### Questions
+- What happens when I click on a shelf? 
+   - I am redirected to the comic book shelf I clicked on
+- What happens when I add a book to a shelf
+   - The book is added to the shelf specified
+- What happens when I add a book to multiple default shelves
+   - That action won't be allowed
+- What happens when I add a book to both a custom and default book shelf
+    - The book is added to both comic bookshelves
+   
 
 ### Acceptance Criteria
 
