@@ -25,11 +25,11 @@ A list of all the comics previously added to the user  comic shelves
 A list of all the comic shelf links. 
 
 
-## **/my/comishelves/{name}**
+## **/my/comishelves/:name**
 
 Query all comics with relation to the default shelf.
 
-## **/my/comishelves/custom/{name}**
+## **/my/comishelves/custom/:name**
 
 Query all comics with relation to that custom shelf.
 
