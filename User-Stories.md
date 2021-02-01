@@ -29,7 +29,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
     - Then at the top of the form, I will see a red message Invalid Login :( please try again.
 3. When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
     - Then at the top of the form, I will see a red message Invalid Login :( please try again.
-4. When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
+4. When I try to fill out the form with a valid email and password and press Enter or press the "Login" button
     - Then I will be redirected to the homepage at the / route.
 5. Given that I am a logged-in user
     - When I refresh the homepage at the / route
@@ -73,11 +73,11 @@ As a first-time user who just wants to demo Comic Collection, I want to be able 
 ### Acceptance Criteria
     - When I choose the demo user option
         - Then I will be redirected to the Home page with login "demo"
-        - I will be logged in as demo user
+        - I will be logged in as a demo user
     - Given that I am a demo user
         - Then I will be able to access pre-populated comic shelves and read statuses.
         - Then I will be able to post persisting reviews and comments under the name "demo".
-        - Then I will have all features of a logged in user under "demo".
+        - Then I will have all features of a logged-in user under "demo".
 
 ## Logout
 
@@ -106,7 +106,7 @@ As a user, when I access the home page there is a populated list of comics. I wa
     - How will the search function work.
         - Users will be able to enter a string into the header's search bar and have a page containing matching titles returned.
 ### Acceptance Criteria
-    - Given that I am a logged in user and I click on a comic from the home page
+    - Given that I am a logged-in user and I click on a comic from the home page
         - I will be taken to the comic's details page that will also contain a button to add the comic to a comic shelf.
         - Comic detail will be: title, description, author, pages, publisher, and published date.
         - Comic reviews will be below the comic details.
@@ -117,21 +117,21 @@ As a user, when I access the home page there is a populated list of comics. I wa
         - The layout of the new page will match the layout of the home page.
 
 ## Comic Shelves
-As a logged in user, I want to access my comic book shelves so that I can keep track of all my books
+As a logged-in user, I want to access my comic shelves so that I can keep track of all my books
 
 ### Questions
 - What happens when I click on a shelf? 
-   - I am redirected to the comic book shelf I clicked on
+   - I am redirected to the comic  shelf I clicked on
 - What happens when I add a book to a shelf
    - The book is added to the shelf specified
 - What happens when I add a book to multiple default shelves
    - That action won't be allowed
-- What happens when I add a book to both a custom and default book shelf
+- What happens when I add a book to both a custom and default comic shelf
     - The book is added to both comic bookshelves
    
 
 ### Acceptance Criteria
-- Given that I am a logged in user
+- Given that I am a logged-in user
     - When I navigate to the /bookshelves route
     - Then I will be shown a list of all my books
 - Given that I am on the bookshelves page
@@ -147,14 +147,14 @@ As a logged in user, I want to access my comic book shelves so that I can keep t
 
 
 ## Reviews
-As a logged in user, I will be able to post a review on any book and have it persist on the database.
+As a logged-in user, I will be able to post a review on any book and have it persist on the database.
 ### Questions
 - Will the reviews be loaded asynchronously with AJAX or will it require a reload of the page?
 - Will a user be able to delete/edit a comment? 
-- Will there be any constraints on our review (max characters amout?)
+- Will there be any constraints on our review (max characters amount?)
 - Will there be a textarea input available on the book page or will I need to be redirected to a different page to fill out a review?
 
-### Acceptance Criteria (needs to be reviewed by team)!!!!
+### Acceptance Criteria (needs to be reviewed by the team)!!!!
 - When I am directed to the page of a specific book
     - I will see a textarea input to input a review, with a button to submit my review
 - When I submit my review
@@ -164,23 +164,23 @@ As a logged in user, I will be able to post a review on any book and have it per
     -  My changes will persist on the review
 - When I delete a review
     - The review will be removed from the book on the DOM
-    - The review will be destroyed in our database / status of deleted will be added(potential recovery)
+    - The review will be destroyed in our database/status of deleted will be added(potential recovery)
 
 
 ## Read Status
-As a logged in user, I want to be able to update my read status of a book so that I can keep track of the books I want to read and have read. 
+As a logged-in user, I want to be able to update my read status of a book so that I can keep track of the books I want to read and have read. 
 ### Questions
 - How will this function be performed?
     - Through AJAX 
 - What will the different statuses be? 
-    - Read, Want to read, Currently reading, and null/no click 
+    - Read, Want to Read, Currently Reading, and null/no click 
 - How will the read status be related to the comic-shelves? 
     - These statuses will be made into shelves and books can be added to multiple shelves
 
 ### Acceptance Criteria
-- Given that I'm a logged-out user and
+- Given that, I'm a logged-out user and
     - When I'm on the / route
-    - Then there will be a option to change the status of a book
+    - Then there will be an option to change the status of a book
 - When I change the status of a book, 
     - Then that change will be stored in the database 
 - When I add a book to another shelf outside of the read statuses 
