@@ -40,16 +40,17 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 ## Signup
 
-As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Comic Collection.
+#### As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Comic Collection.
 
 ### Questions
-    - Will the user enter a username and an email address to signup?
-    - Will we confirm their password during signup?
-    - What routes should we use for signup?
-    - Where should the user be redirected after signup?
-    - Will we allow OAuth authentication via a third party?
-    - What happens if the user with the username or email already exists?
-    - What happens if the user enters the wrong password confirmation?
+- Will the user enter a username and an email address to signup?
+- Will we confirm their password during signup?
+- What routes should we use for signup?
+- Where should the user be redirected after signup?
+- Will we allow OAuth authentication via a third party?
+- What happens if the user with the username or email already exists?
+- What happens if the user enters the wrong password confirmation?
+
 ### Acceptance Criteria
 1.  Given that I'm a user who has not signed up yet and
     - When I'm on the /signup route
@@ -68,53 +69,53 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 As a first-time user who just wants to demo Comic Collection, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Comic Collection without having to go through the trouble of creating a new account.
 
 ### Questions
-    - Do demo users have full access to all readings and reviews? 
-    - Should the demo users be able to post? 
+- Do demo users have full access to all readings and reviews? 
+- Should the demo users be able to post? 
 ### Acceptance Criteria
-    - When I choose the demo user option
+- When I choose the demo user option
         - Then I will be redirected to the Home page with login "demo"
         - I will be logged in as a demo user
-    - Given that I am a demo user
-        - Then I will be able to access pre-populated comic shelves and read statuses.
-        - Then I will be able to post persisting reviews and comments under the name "demo".
-        - Then I will have all features of a logged-in user under "demo".
+- Given that I am a demo user
+    - Then I will be able to access pre-populated comic shelves and read statuses.
+    - Then I will be able to post persisting reviews and comments under the name "demo".
+    - Then I will have all features of a logged-in user under "demo".
 
 ## Logout
 
 As a logged-in user I want to log out via button on the navigation bar so that I can hide my account information to the rest of the users on this device.
 
 ### Questions
-    - Can someone access my information after I am logged out?
+- Can someone access my information after I am logged out?
 ### Acceptance Criteria
-    - When I click the logout button
-        - Account information is hidden from the browser
-        - Remove the session login status
-        - Redirect to login/home page
+- When I click the logout button
+    - Account information is hidden from the browser
+    - Remove the session login status
+    - Redirect to login/home page
 
 ## Comics
 
 As a user, when I access the home page there is a populated list of comics. I want to be able to search through the comic books by title. I want to be able to click on a comic book and be taken to a page containing details and reviews for the comic.
 
 ### Questions
-    - What happens when I click on a comic?
-        - I am redirected to the comic's info page comics/:id
-    - How do we populate without an API?
-        - We will find comic information through another source (ie Google Books) and seed the database by hand.
-    - What will the details page contain?
-        - Comic detail will be: title, description, author, pages, publisher, and published date.
-        - Comic reviews will be below the comic details.
-    - How will the search function work.
-        - Users will be able to enter a string into the header's search bar and have a page containing matching titles returned.
+- What happens when I click on a comic?
+    - I am redirected to the comic's info page comics/:id
+- How do we populate without an API?
+    - We will find comic information through another source (ie Google Books) and seed the database by hand.
+- What will the details page contain?
+    - Comic detail will be: title, description, author, pages, publisher, and published date.
+    - Comic reviews will be below the comic details.
+- How will the search function work.
+    - Users will be able to enter a string into the header's search bar and have a page containing matching titles returned.
 ### Acceptance Criteria
-    - Given that I am a logged-in user and I click on a comic from the home page
-        - I will be taken to the comic's details page that will also contain a button to add the comic to a comic shelf.
-        - Comic detail will be: title, description, author, pages, publisher, and published date.
-        - Comic reviews will be below the comic details.
-        - Layout will be similar to Good Reads.
-        - Sidebars?
-    - Given that I am a public or logged in user
-        - When I enter a search string, matching titles will be returned to be in a new page.
-        - The layout of the new page will match the layout of the home page.
+- Given that I am a logged-in user and I click on a comic from the home page
+    - I will be taken to the comic's details page that will also contain a button to add the comic to a comic shelf.
+    - Comic detail will be: title, description, author, pages, publisher, and published date.
+    - Comic reviews will be below the comic details.
+    - Layout will be similar to Good Reads.
+    - Sidebars?
+- Given that I am a public or logged in user
+    - When I enter a search string, matching titles will be returned to be in a new page.
+    - The layout of the new page will match the layout of the home page.
 
 ## Comic Shelves
 As a logged-in user, I want to access my comic shelves so that I can keep track of all my books
