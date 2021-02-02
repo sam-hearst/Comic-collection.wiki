@@ -8,8 +8,8 @@ Log In Page
 ## **/signup**
 Sign Up page
 
-## **/home**
-Authentication required to access
+## **/**
+Authentication not required to access
 
 Navigation bar, list of comics, comics search, add comics to comic-shelves, delete comics from comic-shelves, comics like/unlike button.
 
