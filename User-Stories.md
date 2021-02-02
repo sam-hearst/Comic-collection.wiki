@@ -121,22 +121,22 @@ As a user, when I access the home page there is a populated list of comics. I wa
 As a logged-in user, I want to access my comic shelves so that I can keep track of all my books
 
 ### Questions
-- What happens when I click on a shelf? 
+- What happens when I click on a comic-shelf? 
    - I am redirected to the comic  shelf I clicked on
-- What happens when I add a book to a shelf
-   - The book is added to the shelf specified
-- What happens when I add a book to multiple default shelves
+- What happens when I add a comic to a shelf
+   - The comic is added to the shelf specified
+- What happens when I add a comic to multiple default shelves
    - That action won't be allowed
-- What happens when I add a book to both a custom and default comic shelf
-    - The book is added to both comic bookshelves
+- What happens when I add a comic to both a custom and default comic shelf
+    - The book is added to comic comic bookshelves
    
 
 ### Acceptance Criteria
 - Given that I am a logged-in user
-    - When I navigate to the /bookshelves route
+    - When I navigate to the /comicshelves route
     - Then I will be shown a list of all my books
 - Given that I am on the bookshelves page
-    - When I click on a bookshelf 
+    - When I click on a comic shelf 
     - Then I will be shown all the books on that bookshelf
 - Given that I am on the bookshelves page 
     - When I delete a book from a shelf
@@ -156,7 +156,7 @@ As a logged-in user, I will be able to post a review on any book and have it per
 - Will there be a textarea input available on the book page or will I need to be redirected to a different page to fill out a review?
 
 ### Acceptance Criteria (needs to be reviewed by the team)!!!!
-- When I am directed to the page of a specific book
+- When I am directed to the page of a specific comic
     - I will see a textarea input to input a review, with a button to submit my review
 - When I submit my review
     - My review will persist under that book 
