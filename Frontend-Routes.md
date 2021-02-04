@@ -18,14 +18,14 @@ Authentication required to review a comic.
 
 Navigation bar, details for specified comic, comic review form, comic reviews, add/delete button to comic-shelves, comic like/unlike button.
 
-## **/my/comic-shelves**
+## **/my/collections**
 
 A list of all the comics previously added to the user  comic-shelves.
 
 A list of all the comic-shelf links. 
 
 
-## **/my/comic-shelves/:name**
+## **/my/collections/:name**
 
 Query all comics with relation to the specific shelf.
 
