@@ -117,33 +117,33 @@ As a user, when I access the home page there is a populated list of comics. I wa
     - When I enter a search string, matching titles will be returned to be in a new page.
     - The layout of the new page will match the layout of the home page.
 
-## Comic Shelves
-As a logged-in user, I want to access my comic shelves so that I can keep track of all my books
+## Collections
+As a logged-in user, I want to access my comic collections so that I can keep track of all my books
 
 ### Questions
-- What happens when I click on a comic-shelf? 
-   - I am redirected to the comic  shelf I clicked on
-- What happens when I add a comic to a shelf
+- What happens when I click on collections? 
+   - I am redirected to my comic collections page.
+- What happens when I add a comic to a collection
    - The comic is added to the shelf specified
-- What happens when I add a comic to multiple default shelves
+- What happens when I add a comic to multiple default collections
    - That action won't be allowed
-- What happens when I add a comic to both a custom and default comic shelf
-    - The book is added to comic comic bookshelves
+- What happens when I add a comic to both a custom and default collection
+    - The book is listed within both collections.
    
 
 ### Acceptance Criteria
 - Given that I am a logged-in user
-    - When I navigate to the /comicshelves route
+    - When I navigate to the /collections route
     - Then I will be shown a list of all my books
-- Given that I am on the bookshelves page
-    - When I click on a comic shelf 
+- Given that I am on the collections page
+    - When I click on a collections 
     - Then I will be shown all the books on that bookshelf
-- Given that I am on the bookshelves page 
-    - When I delete a book from a shelf
-    - Then that book is deleted from that shelf
+- Given that I am on the collections page 
+    - When I delete a book from a collection
+    - Then that comic is no longer listed under that collection
 - Give that I am on the homepage  
-    - When I add a book to a shelf
-    - Then that book will be added to that shelf
+    - When I add a comic to a collection
+    - Then that comic will be added
 
 
 
@@ -189,8 +189,3 @@ As a logged-in user, I want to be able to update my read status of a book so tha
 
 
 
-### Acceptance Criteria
-
-## BONUS - Search Across Multiple Models
-
-## BONUS - Tags
