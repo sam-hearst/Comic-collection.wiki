@@ -4,4 +4,3 @@
 ![Database Schema](https://github.com/sam-hearst/Comic-collection/blob/main/images/database_schema.png?raw=true)
  -->
 
-![Database Schema](https://github.com/sam-hearst/Comic-collection/blob/leobranch/images/database_schema.png?raw=true)
